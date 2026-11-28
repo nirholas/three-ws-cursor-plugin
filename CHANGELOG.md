@@ -1,0 +1,25 @@
+# Changelog
+
+Version history of the `three-ws` plugin, newest first. Built from the git history of `integrations/cursor/three-ws` in https://github.com/nirholas/three.ws, where the plugin is developed.
+
+## 1.4.0
+
+- 2026-11-28: fix(cursor): validate the plugin against Cursor's published schema and ship version 1.4.0 ([96cd391e3](https://github.com/nirholas/three.ws/commit/96cd391e396faefa863658e23db32f3f4b83d08b))
+
+## 1.3.0
+
+- 2026-11-20: feat(cursor-plugin): add /make-3d, /rig and /embed, a reviewer test plan, and a README that matches the live server ([cbe4b45a5](https://github.com/nirholas/three.ws/commit/cbe4b45a5b98550c407e5a4dd500643d4460111d))
+
+## 1.2.0
+
+- 2026-11-20: feat(cursor-plugin): capture the listing screenshots from a real generation and record its run receipt ([be2a97e73](https://github.com/nirholas/three.ws/commit/be2a97e73b56e60df48efa5a34294d08fc6b8fce))
+- 2026-11-20: feat(cursor-plugin): validate the plugin against Cursor's manifest reference and prove its live tools cannot move money ([f4888fd24](https://github.com/nirholas/three.ws/commit/f4888fd243e125b1dad7646e01ef525380a8123d))
+
+## 1.1.0
+
+- 2026-11-20: feat(plugins): sign Hermes and Cursor users in to three.ws so the studio makes models for their account ([3eba5e893](https://github.com/nirholas/three.ws/commit/3eba5e8935048b642cc6d6d492954ff7fcd7763d))
+
+## 1.0.0
+
+- 2026-11-20: fix(plugins): re-sync the Cursor, Grok and Hermes skill bundles with the account wording ([aafc4a917](https://github.com/nirholas/three.ws/commit/aafc4a9174f1316f96a9dabaf805e8c9f22de74a))
+- 2026-11-04: feat(integrations): add Cursor, Dify, Grok and Hermes agent plugins with tests and refresh the Grok page and docs ([88de92980](https://github.com/nirholas/three.ws/commit/88de9298077d828e76a7ff5a3e9f1107543c13d0))
