@@ -2,6 +2,10 @@
 
 Version history of the `three-ws` plugin, newest first. Built from the git history of `integrations/cursor/three-ws` in https://github.com/nirholas/three.ws, where the plugin is developed.
 
+## 1.4.1
+
+- 2026-12-10: feat(plugins): ship AGENTS.md and SECURITY.md in every exported plugin repo, and an FAQ in the Cursor plugin ([e075f69b8](https://github.com/nirholas/three.ws/commit/e075f69b8c23445ba9fed18fb749a621cad57a3b))
+
 ## 1.4.0
 
 - 2026-11-28: fix(cursor): validate the plugin against Cursor's published schema and ship version 1.4.0 ([96cd391e3](https://github.com/nirholas/three.ws/commit/96cd391e396faefa863658e23db32f3f4b83d08b))
