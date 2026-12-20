@@ -2,9 +2,17 @@
 
 Version history of the `three-ws` plugin, newest first. Built from the git history of `integrations/cursor/three-ws` in https://github.com/nirholas/three.ws, where the plugin is developed.
 
+## 1.4.2
+
+- 2026-12-20: fix(cursor-plugin): call the catalog free, not all CC0, since its characters are Mixamo-licensed ([57fc93b11](https://github.com/nirholas/three.ws/commit/57fc93b114919f981ac890c56f4a5b079e57ba27))
+- 2026-12-20: feat(cursor-plugin): three-ws 1.4.2 lists the workflow and critique tools and says rendering needs an account ([15e44a261](https://github.com/nirholas/three.ws/commit/15e44a26108d203229df668705b24f568f5a3b8d))
+
 ## 1.4.1
 
-- 2026-12-10: feat(plugins): ship AGENTS.md and SECURITY.md in every exported plugin repo, and an FAQ in the Cursor plugin ([e075f69b8](https://github.com/nirholas/three.ws/commit/e075f69b8c23445ba9fed18fb749a621cad57a3b))
+- 2026-12-20: fix(grok-plugin): true catalog and account claims in the Grok plugin and the find-3d-assets skill ([68dccda19](https://github.com/nirholas/three.ws/commit/68dccda1971108f1fa5dca89b5723476319613ed))
+- 2026-12-18: agent-3d: repoint every 1.5.2 pin to the 1.5.3 release ([0995952ee](https://github.com/nirholas/three.ws/commit/0995952ee7ab3517c4b28894b0f9a29c38c08795))
+- 2026-12-15: feat(exports): ship llms.txt in the Home Assistant, Cursor plugin and skill repos ([8eb3d69bb](https://github.com/nirholas/three.ws/commit/8eb3d69bb76b74d0a565e4fe6e8c5864e50cefef))
+- 2026-12-10: feat(plugins): ship AGENTS.md and SECURITY.md in every exported plugin repo, and an FAQ in the Cursor plugin ([100ec02b5](https://github.com/nirholas/three.ws/commit/100ec02b50f99abaff37d38fea0b6541c6aa9371))
 
 ## 1.4.0
 

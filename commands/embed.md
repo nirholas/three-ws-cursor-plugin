@@ -7,7 +7,7 @@ description: Turn a GLB into paste-ready HTML for any website, an animated three
 
 Write paste-ready embed code for the model at the URL the user typed after this command.
 
-Embedding needs no account and calls nothing that costs money.
+Nothing here costs money. The render check in step 2 calls `look_at_model`, which needs a free three.ws account; if it answers sign_in_required, give the user its sign-in link, skip the render and ask in one line whether the model is a character or an object.
 
 1. **Check the input.** It must be one public `https://` URL ending in `.glb` (a query
    string after it is fine). If it is missing or is not such a URL, ask the user for the
@@ -26,8 +26,8 @@ Embedding needs no account and calls nothing that costs money.
    ```html
    <script
      type="module"
-     src="https://three.ws/agent-3d/1.5.2/agent-3d.js"
-     integrity="sha384-KdAiFRsdcCbQMu4O5rkoL8hOEYLkmrdpf9ELd7jro+9NTNipWis3oqqFLll7v20Q"
+     src="https://three.ws/agent-3d/1.5.3/agent-3d.js"
+     integrity="sha384-Kx2o1oxhJdGzON9574LO9bS1bQPng7vNq72jieKgr8bOYndg601OJnR9pwoSfkZ6"
      crossorigin="anonymous"
    ></script>
 

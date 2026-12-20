@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## What this is
 
-This is `three-ws` 1.4.1, a Cursor plugin. Generate textured 3D models and rigged avatars, auto-rig a GLB, and search a free CC0 asset catalog.
+This is `three-ws` 1.4.2, a Cursor plugin. Generate textured 3D models and rigged avatars, auto-rig a GLB, and search a free catalog of ready-made props, characters and motion clips.
 
 ## Source of truth
 
@@ -25,6 +25,7 @@ Every skill here is a byte-identical copy of the shared skill pack in `.agents/s
 | `SECURITY.md` | how to report a vulnerability |
 | `assets/` | logo and screenshots |
 | `commands/` | slash commands |
+| `llms.txt` | an index of this repository for AI agents |
 | `mcp.json` | the MCP server configuration |
 | `rules/` | rules the client attaches when their description matches the task |
 | `skills/` | agent skills, one folder per skill, each with a SKILL.md |
