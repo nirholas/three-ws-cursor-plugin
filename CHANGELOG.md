@@ -2,6 +2,10 @@
 
 Version history of the `three-ws` plugin, newest first. Built from the git history of `integrations/cursor/three-ws` in https://github.com/nirholas/three.ws, where the plugin is developed.
 
+## 1.4.3
+
+- 2026-12-22: fix(cursor-plugin): give both rules a short title so plugin directories list them by name, not by a full sentence ([00906c89f](https://github.com/nirholas/three.ws/commit/00906c89fe02164df4f0f63293763d2737ef41ca))
+
 ## 1.4.2
 
 - 2026-12-20: fix(cursor-plugin): call the catalog free, not all CC0, since its characters are Mixamo-licensed ([57fc93b11](https://github.com/nirholas/three.ws/commit/57fc93b114919f981ac890c56f4a5b079e57ba27))

@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## What this is
 
-This is `three-ws` 1.4.2, a Cursor plugin. Generate textured 3D models and rigged avatars, auto-rig a GLB, and search a free catalog of ready-made props, characters and motion clips.
+This is `three-ws` 1.4.3, a Cursor plugin. Generate textured 3D models and rigged avatars, auto-rig a GLB, and search a free catalog of ready-made props, characters and motion clips.
 
 ## Source of truth
 
