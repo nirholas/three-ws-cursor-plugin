@@ -4,13 +4,11 @@ Guidance for AI coding agents working in this repository.
 
 ## What this is
 
-This is `three-ws` 1.4.3, a Cursor plugin. Generate textured 3D models and rigged avatars, auto-rig a GLB, and search a free catalog of ready-made props, characters and motion clips.
+This is `three-ws` 2.0.0, a Cursor plugin. The whole three.ws 3D suite for Cursor: generate models, avatars, CAD parts, materials and scenes; retexture, remesh, segment, rig and animate them; render, inspect, print-check and export to AR or OpenUSD; and search a free asset catalog.
 
 ## Source of truth
 
 This repository is exported from the three.ws monorepo ([nirholas/three.ws](https://github.com/nirholas/three.ws), folder `integrations/cursor/three-ws`) by `scripts/export-plugin-repo.mjs`. Make changes there, then re-export. An edit made only here is overwritten by the next export. The export writes `CHANGELOG.md`, and writes `AGENTS.md` and `SECURITY.md` when the folder has none of its own.
-
-Every skill here is a byte-identical copy of the shared skill pack in `.agents/skills/` of the monorepo. Edit the pack, then copy it in; the monorepo's tests fail on drift.
 
 ## Layout
 
