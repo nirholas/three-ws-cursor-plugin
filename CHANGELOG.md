@@ -2,6 +2,11 @@
 
 Version history of the `three-ws` plugin, newest first. Built from the git history of `integrations/cursor/three-ws` in https://github.com/nirholas/three.ws, where the plugin is developed.
 
+## 2.1.0
+
+- 2026-12-27: feat(plugins): ship the new character skills and review evals in the Cursor and Grok plugins (2.1.0) ([7432589b4](https://github.com/nirholas/three.ws/commit/7432589b4e2ba5ffd286f567f4308dbe3d806989))
+- 2026-12-27: feat(skills): four character and game-asset skills adapted from fal-ai-community/skills (MIT) ([b696ec3d2](https://github.com/nirholas/three.ws/commit/b696ec3d21fb6e13f7101c1b821b167d8dfbe4ea))
+
 ## 2.0.0
 
 - 2026-12-23: feat(cursor-plugin): 2.0.0 connects the whole 3D suite with commands for every workflow ([37a45dd9a](https://github.com/nirholas/three.ws/commit/37a45dd9a5e6a9a66324ee33c34f09b3715d6ff4))
