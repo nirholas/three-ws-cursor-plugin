@@ -135,7 +135,7 @@ when their description matches the task, so they add nothing to unrelated chats.
 | `build-a-character-select-scene` | A Three.js roster page of rigged, animated, compressed characters |
 
 The skills are byte-identical copies (scripts left out) of the three.ws skill pack in
-[`.agents/skills/`](https://github.com/nirholas/three.ws/tree/main/.agents/skills).
+[`.agents/skills/`](https://github.com/threews/three.ws/tree/main/.agents/skills).
 `tests/cursor-plugin.test.js` in the three.ws repository fails if a copy drifts from its source.
 The plugin leaves out skill scripts: `make-a-2d-sprite-pack` points at its
 atlas checker script in the three.ws repository instead of bundling it, so the plugin
@@ -265,7 +265,7 @@ the agent when to use which tool.
 
 - Server: `https://three.ws/mcp/3d` (Streamable HTTP, MCP OAuth; an `Authorization: Bearer <API key>` header also works)
 - Docs: <https://three.ws/docs/mcp#3d-suite>
-- Source: <https://github.com/nirholas/three.ws>
+- Source: <https://github.com/threews/three.ws>
 
 ## License
 

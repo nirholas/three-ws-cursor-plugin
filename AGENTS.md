@@ -8,7 +8,7 @@ This is `three-ws` 2.1.0, a Cursor plugin. The whole three.ws 3D suite for Curso
 
 ## Source of truth
 
-This repository is exported from the three.ws monorepo ([nirholas/three.ws](https://github.com/nirholas/three.ws), folder `integrations/cursor/three-ws`) by `scripts/export-plugin-repo.mjs`. Make changes there, then re-export. An edit made only here is overwritten by the next export. The export writes `CHANGELOG.md`, and writes `AGENTS.md` and `SECURITY.md` when the folder has none of its own.
+This repository is exported from the three.ws monorepo ([threews/three.ws](https://github.com/threews/three.ws), folder `integrations/cursor/three-ws`) by `scripts/export-plugin-repo.mjs`. Make changes there, then re-export. An edit made only here is overwritten by the next export. The export writes `CHANGELOG.md`, and writes `AGENTS.md` and `SECURITY.md` when the folder has none of its own.
 
 Every skill here is a byte-identical copy of the shared skill pack in `.agents/skills/` of the monorepo (a copy may leave out a skill's scripts). Edit the pack, then copy it in; the monorepo's tests fail on drift.
 

@@ -131,4 +131,4 @@ connectors and coding-agent plugins). Terms of service:
 ## Contact
 
 privacy@three.ws for data questions and removal requests. Source and issues:
-<https://github.com/nirholas/three.ws>.
+<https://github.com/threews/three.ws>.

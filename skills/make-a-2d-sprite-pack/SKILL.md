@@ -108,7 +108,7 @@ node check-sprite-pack.mjs walk/hero.json
 
 The script sits next to this SKILL.md and needs only Node 18 or later. A copy
 of the skill that carries SKILL.md alone can fetch it from
-`https://raw.githubusercontent.com/nirholas/three.ws/main/.agents/skills/make-a-2d-sprite-pack/check-sprite-pack.mjs`.
+`https://raw.githubusercontent.com/threews/three.ws/main/.agents/skills/make-a-2d-sprite-pack/check-sprite-pack.mjs`.
 
 It reports and fails on: image size not matching `meta.size`; a frame outside
 the image, overlapping another, or not `meta.frameSize`; a grid where
